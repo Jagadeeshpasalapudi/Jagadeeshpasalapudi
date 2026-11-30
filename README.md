@@ -1,16 +1,83 @@
-## Hi there 👋
+# Hey there! 👋 I'm Jagadeesh Pasalapudi
 
-<!--
-**Jagadeeshpasalapudi/Jagadeeshpasalapudi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 MERN Stack Developer | Python Full Stack Developer
 
-Here are some ideas to get you started:
+I'm a passionate Full Stack Developer who enjoys building modern, responsive, and scalable web applications. I work with the MERN stack and Python technologies to turn ideas into practical digital solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 B.Tech Computer Science Engineering Student
+- 💻 Interested in Full Stack Web Development
+- 🌱 Continuously learning new technologies and improving my development skills
+- 🔭 Building real-world projects using MERN Stack and Python
+- 🤝 Open to internships, collaborations, freelance projects, and developer opportunities
+- 🎯 Goal: Become a skilled Full Stack Software Engineer
+
+---
+
+## 🛠️ Technical Skills
+
+**Frontend Development**
+- HTML5
+- CSS3
+- JavaScript
+- React.js
+- Responsive Web Design
+
+**Backend Development**
+- Node.js
+- Express.js
+- Python
+- Flask
+- REST APIs
+
+**Databases**
+- MongoDB
+- MySQL
+
+**Tools & Technologies**
+- Git & GitHub
+- VS Code
+- Postman
+- Cloudinary
+- Vercel
+- Render
+
+---
+
+## 🚀 Featured Projects
+
+### 1. Real Estate Management System
+- Full Stack MERN application
+- Property listing and management
+- User authentication
+- Add, edit, and delete properties
+- Dashboard and property management features
+
+### 2. Face Attendance Management System
+- Built using Python and Flask
+- Face recognition-based attendance
+- MongoDB database integration
+- Attendance tracking and reporting
+- PDF report generation
+
+---
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jagadeeshPasalapudi&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jagadeeshPasalapudi&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+## 🤝 Let's Connect
+
+- GitHub: https://github.com/jagadeeshPasalapudi
+- LinkedIn: Add your LinkedIn profile URL
+- Portfolio: 
+- Email: jagadeeshpasalapudi2008@gmail.com
+
+---
+
+### 💡 "Code. Create. Innovate. Repeat."
+
+Thanks for visiting my GitHub profile! ⭐
