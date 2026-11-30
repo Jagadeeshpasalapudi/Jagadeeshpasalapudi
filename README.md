@@ -71,9 +71,9 @@ I'm a passionate Full Stack Developer who enjoys building modern, responsive, an
 
 ## 🤝 Let's Connect
 
-- GitHub: https://github.com/jagadeeshPasalapudi
-- LinkedIn: Add your LinkedIn profile URL
-- Portfolio: 
+- GitHub: https://github.com/jagadeeshpasalapudi
+- LinkedIn: https://www.linkedin.com/in/jagadeesh-pasalapudi/
+- Portfolio: https://jagadeesh-portfolio-two-nu.vercel.app/
 - Email: jagadeeshpasalapudi2008@gmail.com
 
 ---
